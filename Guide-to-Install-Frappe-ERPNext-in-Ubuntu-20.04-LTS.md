@@ -78,7 +78,7 @@ Create a file `/etc/my.cnf.d/frappe.cnf` or `/etc/mysql/mariadb.conf.d/frappe.cn
 
 https://discuss.erpnext.com/t/table-tabdefaultvalue-missing-error-when-creating-new-site/78019/10
 
-      Restart MariaDB
+###      Restart MariaDB
 
 ###       Now press (Ctrl-X) to exit
 
