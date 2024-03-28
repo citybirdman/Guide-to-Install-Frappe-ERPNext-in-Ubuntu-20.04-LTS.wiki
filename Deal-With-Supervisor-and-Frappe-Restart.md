@@ -1,7 +1,9 @@
 # You can use this command
     sudo bench setup production <OS username>
 
+
 # If Didn't work then execute these commands
+
 ## First: thing is to install Supervisor
 
     sudo apt-get -y install supervisor
