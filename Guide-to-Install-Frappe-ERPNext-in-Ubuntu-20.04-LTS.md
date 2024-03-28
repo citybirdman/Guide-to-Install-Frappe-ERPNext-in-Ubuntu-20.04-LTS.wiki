@@ -117,6 +117,11 @@ https://discuss.erpnext.com/t/table-tabdefaultvalue-missing-error-when-creating-
     bench init --frappe-branch=version-13 --python=python3.8 erpnext
     
     cd erpnext/
+
+### Edit privileges for your user
+    chmod -R o+rx /home/[frappe-user]/
+
+### Start bench
     bench start
     
 ### STEP 14 create a site in frappe bench 
