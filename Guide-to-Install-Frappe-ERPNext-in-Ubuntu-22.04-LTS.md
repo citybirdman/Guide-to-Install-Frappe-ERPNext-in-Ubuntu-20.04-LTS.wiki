@@ -117,7 +117,7 @@ Now press (Ctrl-X) to exit
     
 ### STEP 13 initilise the frappe bench & install frappe latest version 
 
-    bench init --frappe-branch=version-13 frappe-bench 
+    bench init --frappe-branch=version-14 frappe-bench 
     
     cd frappe-bench/
     bench start
@@ -130,9 +130,9 @@ Now press (Ctrl-X) to exit
 
 ### STEP 15 install ERPNext latest version in bench & site
 
-    bench get-app erpnext --branch version-13
+    bench get-app erpnext --branch version-14
     ###OR
-    bench get-app https://github.com/frappe/erpnext --branch version-13
+    bench get-app https://github.com/frappe/erpnext --branch version-14
 
     bench --site dcode.com install-app erpnext
     
